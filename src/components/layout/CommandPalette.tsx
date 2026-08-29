@@ -25,7 +25,7 @@ export const CommandPalette: React.FC = () => {
     { id: "2", label: "General Ledger & Accounting", category: "Financials", href: "/finance/ledger", keywords: "journal entry debits credits accounting ledger" },
     { id: "3", label: "Invoices & Accounts Receivable", category: "Financials", href: "/finance/invoices", keywords: "invoices billing customers ar paid overdue" },
     { id: "4", label: "Inventory Stock Levels", category: "Supply Chain", href: "/inventory/stock", keywords: "stock inventory warehouse reorder fifo lifo sku" },
-    { id: "5", label: "Multi-Warehouse Management", category: "Supply Chain", href: "/inventory/warehouses", icon: "🏢", href: "/inventory/warehouses", keywords: "warehouses logistics storage transfer" },
+    { id: "5", label: "Multi-Warehouse Management", category: "Supply Chain", href: "/inventory/warehouses", keywords: "warehouses logistics storage transfer" },
     { id: "6", label: "CRM Sales Pipeline", category: "Sales", href: "/crm/pipeline", keywords: "crm sales deals leads pipeline negotiation" },
     { id: "7", label: "HR Employee Directory & Payroll", category: "HR", href: "/hr/employees", keywords: "hr payroll employees salary benefits" },
     { id: "8", label: "Manufacturing & Work Orders", category: "MRP", href: "/mrp/orders", keywords: "mrp work orders production bom shop floor" },
